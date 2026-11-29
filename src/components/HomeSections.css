@@ -1,13 +1,13 @@
 /* ── Hero additions ── */
-.hero-subtitle { font-family: var(--font-hindi); font-size: clamp(0.9rem, 2vw, 1.1rem); color: var(--text-secondary); margin-bottom: 16px; }
+.hero-subtitle { font-family: var(--font-hindi); font-size: clamp(0.9rem, 2vw, 1.1rem); color: rgba(255,255,255,0.88); margin-bottom: 16px; }
 .hero-live-bar {
   display: flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: center;
   background: rgba(37,211,102,0.07); border: 1px solid rgba(37,211,102,0.2);
   border-radius: 30px; padding: 10px 22px; margin-bottom: 28px;
 }
 .hlb-open { color: #25d366; font-weight: 700; }
-.hlb-sep { color: rgba(255,255,255,0.15); }
-.hero-live-bar span { font-family: var(--font-hindi); color: var(--text-secondary); font-size: 0.85rem; }
+.hlb-sep { color: rgba(255,255,255,0.4); }
+.hero-live-bar span { font-family: var(--font-hindi); color: rgba(255,255,255,0.85); font-size: 0.85rem; }
 
 /* ── Temple Status ── */
 .temple-status-section { padding: 70px 0 !important; }

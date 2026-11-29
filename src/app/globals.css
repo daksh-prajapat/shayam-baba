@@ -187,9 +187,9 @@ section:nth-child(even) { background: var(--bg-section); }
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(37,211,102,0.12);
-  border: 1px solid rgba(37,211,102,0.3);
-  color: #16a34a;
+  background: rgba(37,211,102,0.15);
+  border: 1px solid rgba(37,211,102,0.4);
+  color: #4ade80;
   padding: 9px 16px;
   border-radius: 20px;
   text-decoration: none;
@@ -199,7 +199,7 @@ section:nth-child(even) { background: var(--bg-section); }
   margin-top: 12px;
   transition: all 0.3s;
 }
-.footer-wa-update:hover { background: rgba(37,211,102,0.2); }
+.footer-wa-update:hover { background: rgba(37,211,102,0.25); }
 
 /* ── Responsive ── */
 @media (max-width: 768px) {

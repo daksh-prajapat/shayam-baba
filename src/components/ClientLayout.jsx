@@ -20,16 +20,22 @@ export default function ClientLayout({ children }) {
     return () => clearTimeout(t)
   }, [])
 
-  // paddingTop = banner height (if visible) + navbar height
-  const topPad = (showBanner ? BANNER_H : 0) + NAVBAR_H
+  // Total fixed header height = banner (if shown) + navbar
+  const headerH = (showBanner ? BANNER_H : 0) + NAVBAR_H
+
+  // Expose as CSS variable so hero/any section can use it
+  const cssVars = mounted
+    ? { '--header-h': `${headerH}px` }
+    : { '--header-h': `${NAVBAR_H}px` }
 
   return (
-    <div className="app-wrapper">
+    <div className="app-wrapper" style={cssVars}>
       {showBanner && (
         <NotificationBanner onClose={() => setShowBanner(false)} />
       )}
       <Navbar onContactClick={() => setShowPopup(true)} bannerVisible={showBanner} />
-      <main className="main-content" style={{ paddingTop: mounted ? topPad : NAVBAR_H }}>
+      {/* NO paddingTop here — each page/section handles its own offset via var(--header-h) */}
+      <main className="main-content">
         {children}
       </main>
       <Footer />

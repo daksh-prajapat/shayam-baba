@@ -80,6 +80,34 @@ body {
 .app-wrapper { min-height: 100vh; display: flex; flex-direction: column; }
 .main-content { flex: 1; }
 
+/* Regular pages (non-hero) need top padding to clear fixed header.
+   Add this class OR use padding: var(--header-h, 118px) in page hero sections. */
+.page-top-pad {
+  padding-top: var(--header-h, 118px);
+}
+
+/* ── All page-hero sections flush under fixed header ── */
+.swamani-hero,
+.bhandara-hero,
+.contact-hero,
+.gallery-hero,
+.bh-hero,
+.booking-hero,
+.bhajan-hero,
+.bhog-hero,
+.blog-hero,
+.ek-hero,
+.festivals-hero,
+.katha-hero,
+.nishan-hero,
+.timings-page .page-hero,
+.travel-hero,
+.hotels-hero,
+.dharamshala-hero,
+.restaurants-hero {
+  padding-top: var(--header-h, 118px) !important;
+}
+
 /* ── Container ── */
 .container {
   max-width: 1200px;

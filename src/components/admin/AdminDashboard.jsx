@@ -1,7 +1,7 @@
 'use client'
 import { useState, useEffect, useCallback } from 'react'
 import { FaWhatsapp } from 'react-icons/fa'
-import { FiPhone, FiLogOut, FiRefreshCw, FiSearch, FiEdit2, FiCheck, FiX, FiTrendingUp, FiUsers, FiDollarSign, FiClock } from 'react-icons/fi'
+import { FiPhone, FiLogOut, FiRefreshCw, FiSearch, FiEdit2, FiCheck, FiX, FiTrendingUp, FiUsers, FiDollarSign, FiClock, FiDownload } from 'react-icons/fi'
 import { fetchAllBookings, updateBookingStatus } from '@/lib/bookingApi'
 import './AdminDashboard.css'
 
@@ -20,6 +20,57 @@ const serviceEmoji = {
   swamani:  '👑', prasad: '🍯', bhandara: '🍽️',
   seva:     '🙏', bhog:  '🍛', shringar: '🌸',
   nishan:   '🚩', donation: '💛',
+}
+
+/* ─── CSV Export ─── */
+function exportToCSV(bookings) {
+  const headers = [
+    'Booking ID', 'Name', 'Phone', 'Email', 'City', 'Address',
+    'Service Name', 'Service Type', 'Amount (₹)', 'Payment Status',
+    'Payment Verified', 'Razorpay Order ID', 'Razorpay Payment ID',
+    'Booking Status', 'Admin Note', 'Service Date', 'Occasion', 'Note',
+    'Created At'
+  ]
+
+  const escape = (val) => {
+    if (val == null) return ''
+    const str = String(val).replace(/"/g, '""')
+    return str.includes(',') || str.includes('"') || str.includes('\n') ? `"${str}"` : str
+  }
+
+  const rows = bookings.map(b => [
+    escape(b.bookingId),
+    escape(b.name),
+    escape(b.phone),
+    escape(b.email),
+    escape(b.city),
+    escape(b.address),
+    escape(b.serviceName),
+    escape(b.serviceType),
+    escape(b.amount),
+    escape(b.paymentStatus),
+    escape(b.paymentVerified ? 'Yes' : 'No'),
+    escape(b.razorpayOrderId),
+    escape(b.razorpayPaymentId),
+    escape(b.status),
+    escape(b.adminNote),
+    escape(b.date),
+    escape(b.occasion),
+    escape(b.note),
+    escape(b.createdAt ? new Date(b.createdAt).toLocaleString('en-IN') : ''),
+  ].join(','))
+
+  const csv = [headers.join(','), ...rows].join('\n')
+  const blob = new Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8;' })  // BOM for Excel Hindi support
+  const url  = URL.createObjectURL(blob)
+  const link = document.createElement('a')
+  const date = new Date().toISOString().slice(0, 10)
+  link.href     = url
+  link.download = `khatu-shyam-bookings-${date}.csv`
+  document.body.appendChild(link)
+  link.click()
+  document.body.removeChild(link)
+  URL.revokeObjectURL(url)
 }
 
 /* ─── Login Form ─── */
@@ -143,6 +194,7 @@ export default function AdminDashboard() {
   const [filterType, setFilterType]       = useState('')
   const [page, setPage]                   = useState(1)
   const [editingId, setEditingId]         = useState(null)
+  const [exportLoading, setExportLoading] = useState(false)
 
   useEffect(() => {
     const saved = sessionStorage.getItem(ADMIN_TOKEN_KEY)
@@ -187,6 +239,26 @@ export default function AdminDashboard() {
   const handleLogout = () => {
     sessionStorage.removeItem(ADMIN_TOKEN_KEY)
     setToken(null)
+  }
+
+  // ── Export ALL bookings to CSV (fetches all pages) ──
+  const handleExportCSV = async () => {
+    setExportLoading(true)
+    try {
+      // Fetch all bookings (up to 1000) for export — ignores current page filter
+      const data = await fetchAllBookings(token, {
+        limit: 1000,
+        page: 1,
+        ...(search        && { search }),
+        ...(filterStatus  && { status: filterStatus }),
+        ...(filterType    && { serviceType: filterType }),
+      })
+      exportToCSV(data.bookings || [])
+    } catch (err) {
+      alert('Export failed: ' + err.message)
+    } finally {
+      setExportLoading(false)
+    }
   }
 
   if (!token) return <AdminLogin onLogin={setToken} />
@@ -245,6 +317,10 @@ export default function AdminDashboard() {
           </select>
           <button className="admin-refresh-btn" onClick={() => loadBookings(token)} disabled={loading}>
             <FiRefreshCw style={{ animation: loading ? 'spin 1s linear infinite' : 'none' }} /> Refresh
+          </button>
+          <button className="admin-export-btn" onClick={handleExportCSV} disabled={exportLoading}>
+            <FiDownload style={{ animation: exportLoading ? 'spin 1s linear infinite' : 'none' }} />
+            {exportLoading ? 'Exporting...' : 'CSV Export'}
           </button>
         </div>
 

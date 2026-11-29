@@ -350,3 +350,45 @@
   font-size: 0.65rem; color: var(--text-muted);
   word-break: break-all; max-width: 160px; text-align: right;
 }
+
+/* ── Cancel confirm inline ── */
+.bh-cancel-confirm {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  animation: fadeIn 0.15s ease;
+}
+.bh-cancel-confirm span {
+  font-family: var(--font-hindi);
+  color: #ff8888;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+@keyframes fadeIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+
+/* Cancelled status badge */
+.bh-cancelled-badge {
+  font-size: 0.72rem;
+  padding: 2px 10px;
+  border-radius: 20px;
+  background: rgba(229,57,53,0.12);
+  color: #e53935;
+  border: 1px solid rgba(229,57,53,0.3);
+  font-weight: 700;
+}
+
+/* ── Mobile responsive improvements ── */
+@media (max-width: 600px) {
+  .bh-item { padding: 14px; gap: 12px; }
+  .bh-item-icon { font-size: 1.6rem; }
+  .bh-item-name { font-size: 0.9rem; }
+  .bh-item-amount { font-size: 1.1rem; }
+  .bh-item-right { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 6px; width: 100%; }
+  .bh-item-actions { width: 100%; justify-content: flex-start; margin-top: 4px; }
+  .bh-view-btn { flex: 1; justify-content: center; }
+  .bh-filter-tabs { gap: 6px; }
+  .bh-filter-btn { padding: 6px 12px; font-size: 0.78rem; }
+  .bh-stats { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .bh-stat-num { font-size: 1.5rem; }
+}

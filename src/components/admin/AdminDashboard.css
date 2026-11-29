@@ -1,6 +1,7 @@
 /* ── Admin Dashboard Styles ── */
 .admin-wrap {
   min-height: 100vh;
+  padding-top: var(--header-h, 118px);
   background: #0d0514;
   color: #e0d0f0;
   font-family: 'Poppins', sans-serif;
@@ -140,6 +141,23 @@
 }
 .admin-refresh-btn:hover { background: rgba(212, 160, 23, 0.2); }
 .admin-refresh-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.admin-export-btn {
+  background: rgba(37, 211, 102, 0.1);
+  border: 1px solid rgba(37, 211, 102, 0.3);
+  border-radius: 8px;
+  padding: 9px 16px;
+  color: #25d366;
+  cursor: pointer;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+.admin-export-btn:hover { background: rgba(37, 211, 102, 0.2); }
+.admin-export-btn:disabled { opacity: 0.5; cursor: not-allowed; }
 
 /* Table */
 .admin-table-wrap {

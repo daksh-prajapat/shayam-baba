@@ -121,3 +121,21 @@ export async function updateBookingStatus(adminToken, bookingId, updates) {
   if (!res.ok) throw new Error(data.error || 'Update failed')
   return data
 }
+
+/**
+ * cancelBooking(sessionToken, bookingId)
+ * Users cancel their own booking — server validates ownership via JWT phone.
+ */
+export async function cancelBooking(sessionToken, bookingId) {
+  const res = await fetch(`/api/bookings/${bookingId}`, {
+    method:  'PATCH',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${sessionToken}`,
+    },
+    body: JSON.stringify({ status: 'Cancelled' }),
+  })
+  const data = await res.json()
+  if (!res.ok) throw new Error(data.error || 'Cancel failed')
+  return data
+}

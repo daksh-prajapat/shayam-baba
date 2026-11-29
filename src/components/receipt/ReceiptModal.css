@@ -194,3 +194,16 @@
   background: rgba(212,160,23,0.18);
   transform: translateY(-1px);
 }
+
+/* ── Receipt print helper classes ── */
+.svc-label { font-size: 0.85rem; color: #666; margin-bottom: 4px; }
+.rp-price-box .svc { font-size: 0.78rem; color: #888; margin-top: 4px; }
+.rp-footer-sub { margin-top: 6px; font-size: 0.75rem; opacity: 0.8; }
+.rp-footer-tiny { margin-top: 4px; font-size: 0.7rem; opacity: 0.6; }
+
+/* ── Print media query — hide modal chrome, show only receipt ── */
+@media print {
+  .receipt-overlay, .rm-header, .rm-actions, .rm-bottom-actions { display: none !important; }
+  .receipt-modal { all: unset; }
+  .rm-receipt-wrap { padding: 0; }
+}

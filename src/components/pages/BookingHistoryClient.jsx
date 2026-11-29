@@ -2,10 +2,10 @@
 import { useState, useEffect, useCallback } from 'react'
 import Link from 'next/link'
 import { FaWhatsapp } from 'react-icons/fa'
-import { FiPhone, FiTrash2, FiEye, FiClock, FiSearch, FiLogOut, FiShield, FiRefreshCw } from 'react-icons/fi'
+import { FiPhone, FiTrash2, FiEye, FiClock, FiSearch, FiLogOut, FiShield, FiRefreshCw, FiXCircle, FiPrinter } from 'react-icons/fi'
 import { formatDate, paymentStatusLabel } from '@/lib/bookingStorage'
 import ReceiptModal from '@/components/receipt/ReceiptModal'
-import { fetchMyBookings } from '@/lib/bookingApi'
+import { fetchMyBookings, cancelBooking } from '@/lib/bookingApi'
 import './BookingHistory.css'
 
 const SESSION_KEY = 'ks_session_token'
@@ -154,6 +154,8 @@ export default function BookingHistoryClient() {
   const [fetching, setFetching]         = useState(false)
   const [error, setError]               = useState('')
   const [isOwner, setIsOwner]           = useState(false)
+  const [cancellingId, setCancellingId] = useState(null)   // bookingId being cancelled
+  const [cancelConfirmId, setCancelConfirmId] = useState(null) // confirm dialog
 
   // ── Restore session on mount ──
   useEffect(() => {
@@ -201,6 +203,20 @@ export default function BookingHistoryClient() {
     setBookings([]); setFiltered([])
     setSearch(''); setFilterType('all')
     setIsOwner(false); setLoading(false)
+  }
+
+  const handleCancelBooking = async (bookingId) => {
+    setCancellingId(bookingId)
+    try {
+      const data = await cancelBooking(token, bookingId)
+      // Update the booking in state
+      setBookings(prev => prev.map(b => b.bookingId === bookingId ? { ...b, status: 'Cancelled' } : b))
+      setCancelConfirmId(null)
+    } catch (err) {
+      setError(err.message || 'Cancel नहीं हो सका। दोबारा कोशिश करें।')
+    } finally {
+      setCancellingId(null)
+    }
   }
 
   // ── Search + filter ──
@@ -419,6 +435,30 @@ export default function BookingHistoryClient() {
                       }}>
                         <FaWhatsapp />
                       </button>
+                      {/* Cancel button — only for non-completed, non-cancelled bookings */}
+                      {!['Completed', 'Cancelled'].includes(booking.status) && (
+                        cancelConfirmId === bid ? (
+                          <div className="bh-cancel-confirm">
+                            <span className="hindi-text">Cancel करें?</span>
+                            <button
+                              className="bh-confirm-yes"
+                              onClick={() => handleCancelBooking(bid)}
+                              disabled={cancellingId === bid}
+                            >
+                              {cancellingId === bid ? '⏳' : '✅ हाँ'}
+                            </button>
+                            <button className="bh-confirm-no" onClick={() => setCancelConfirmId(null)}>नहीं</button>
+                          </div>
+                        ) : (
+                          <button
+                            className="bh-del-btn"
+                            title="Cancel Booking"
+                            onClick={() => setCancelConfirmId(bid)}
+                          >
+                            <FiXCircle />
+                          </button>
+                        )
+                      )}
                     </div>
                   </div>
                 </div>

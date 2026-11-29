@@ -19,36 +19,41 @@ export default function ReceiptModal({ booking, onClose }) {
 
   const handlePrint = () => {
     const content = receiptRef.current.innerHTML
-    const printWindow = window.open('', '_blank', 'width=600,height=800')
+    const printWindow = window.open('', '_blank', 'width=620,height=850')
     printWindow.document.write(`
       <!DOCTYPE html>
-      <html>
+      <html lang="hi">
         <head>
           <meta charset="utf-8" />
-              <div style={{ fontSize: '0.75rem', opacity: 0.8 }}>Receipt - {bookingDisplayId}</div>
+          <meta name="viewport" content="width=device-width, initial-scale=1" />
+          <title>Receipt - ${bookingDisplayId}</title>
+          <link rel="preconnect" href="https://fonts.googleapis.com" />
+          <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
           <style>
-            @import url('https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Poppins:wght@400;600;700&display=swap');
             * { margin: 0; padding: 0; box-sizing: border-box; }
-            body { font-family: 'Poppins', sans-serif; background: #fff; color: #1a0a24; padding: 20px; }
+            body { font-family: 'Poppins', sans-serif; background: #fff; color: #1a0a24; padding: 24px; }
             .hindi-text { font-family: 'Tiro Devanagari Hindi', serif; }
             .receipt-print { max-width: 500px; margin: 0 auto; border: 2px solid #D4A017; border-radius: 12px; overflow: hidden; }
-            .rp-header { background: linear-gradient(135deg, #1a0a24, #2d1040); color: #D4A017; text-align: center; padding: 20px; }
-            .rp-header h2 { font-size: 1.4rem; margin-bottom: 4px; }
-            .rp-header p { font-size: 0.8rem; opacity: 0.8; }
-            .rp-id { background: #D4A017; color: #1a0a24; text-align: center; padding: 8px; font-weight: 700; font-size: 0.9rem; display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; }
-            .rp-body { padding: 20px; }
-            .rp-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #eee; font-size: 0.88rem; }
-            .rp-row:last-child { border-bottom: none; }
-            .rp-label { color: #666; }
-            .rp-value { font-weight: 600; color: #1a0a24; text-align: right; max-width: 60%; }
-            .rp-price-box { background: #fff8e7; border: 2px solid #D4A017; border-radius: 10px; padding: 14px; text-align: center; margin: 16px 0; }
-            .rp-price-box .amount { font-size: 2rem; font-weight: 800; color: #D4A017; }
-            .rp-footer { background: #1a0a24; color: #D4A017; text-align: center; padding: 14px; font-size: 0.82rem; }
-            .rp-status { display: inline-block; padding: 4px 16px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; margin: 8px 0; }
-            .status-paid { background: #25d366; color: white; }
-            .status-pending { background: #888; color: white; }
-            .status-failed { background: #e53935; color: white; }
-            .status-cancelled { background: #f57c00; color: white; }
+            .rp-header { background: linear-gradient(135deg, #1a0a24, #2d1040); color: #D4A017; text-align: center; padding: 24px 20px; }
+            .rp-header .rp-logo { font-size: 2.5rem; margin-bottom: 8px; }
+            .rp-header h2 { font-size: 1.5rem; margin-bottom: 4px; font-family: 'Tiro Devanagari Hindi', serif; }
+            .rp-header p { font-size: 0.82rem; opacity: 0.85; margin-top: 3px; color: rgba(255,255,255,0.8); }
+            .rp-id { background: #D4A017; color: #1a0a24; text-align: center; padding: 10px 16px; font-weight: 700; font-size: 0.95rem; display:flex; align-items:center; justify-content:center; gap:12px; flex-wrap:wrap; }
+            .rp-status { display:inline-block; padding:3px 14px; border-radius:20px; font-size:0.78rem; font-weight:700; color:#fff; }
+            .rp-price-box { background: #fff8e7; border-bottom: 2px solid #D4A017; padding: 20px; text-align: center; }
+            .rp-price-box .amount { font-size: 2.4rem; font-weight: 800; color: #D4A017; }
+            .rp-price-box .svc { font-size: 0.82rem; color: #888; margin-top: 4px; font-family: 'Tiro Devanagari Hindi', serif; }
+            .rp-body { padding: 16px 20px; }
+            .rp-row { display:flex; justify-content:space-between; align-items:flex-start; padding:9px 0; border-bottom:1px solid #f0e8d0; font-size:0.88rem; gap:12px; }
+            .rp-row:last-child { border-bottom:none; }
+            .rp-label { color:#888; flex-shrink:0; font-family:'Tiro Devanagari Hindi',serif; }
+            .rp-value { font-weight:600; color:#1a0a24; text-align:right; word-break:break-word; }
+            .rp-footer { background:#1a0a24; color:#D4A017; text-align:center; padding:18px; }
+            .rp-footer p { font-size:0.82rem; line-height:1.7; }
+            @media print {
+              body { padding: 0; }
+              @page { margin: 10mm; size: A5; }
+            }
           </style>
         </head>
         <body>${content}</body>
@@ -56,7 +61,7 @@ export default function ReceiptModal({ booking, onClose }) {
     `)
     printWindow.document.close()
     printWindow.focus()
-    setTimeout(() => { printWindow.print(); printWindow.close() }, 500)
+    setTimeout(() => { printWindow.print() }, 600)
   }
 
   const handleWhatsApp = () => {
@@ -137,9 +142,9 @@ export default function ReceiptModal({ booking, onClose }) {
 
               {/* Price */}
               <div className="rp-price-box">
-                <div className="hindi-text" style={{ fontSize: '0.85rem', color: '#666', marginBottom: 4 }}>कुल राशि</div>
+                <div className="hindi-text svc-label">कुल राशि</div>
                 <div className="amount">₹{booking.amount?.toLocaleString('hi-IN')}</div>
-                <div className="hindi-text" style={{ fontSize: '0.75rem', color: '#888', marginTop: 4 }}>{booking.serviceName}</div>
+                <div className="hindi-text svc">{booking.serviceName}</div>
               </div>
 
               {/* Details */}
@@ -210,8 +215,8 @@ export default function ReceiptModal({ booking, onClose }) {
               {/* Footer */}
               <div className="rp-footer">
                 <p className="hindi-text">🙏 बाबा श्याम की कृपा आप पर बनी रहे!</p>
-                <p style={{ marginTop: 6, fontSize: '0.75rem', opacity: 0.8 }}>खाटू श्याम जी, सीकर, राजस्थान • 9051858687</p>
-                <p style={{ marginTop: 4, fontSize: '0.7rem', opacity: 0.6 }}>This is a digital receipt. Keep it safe.</p>
+                <p className="rp-footer-sub">खाटू श्याम जी, सीकर, राजस्थान • 9051858687</p>
+                <p className="rp-footer-tiny">This is a digital receipt. Keep it safe.</p>
               </div>
             </div>
           </div>

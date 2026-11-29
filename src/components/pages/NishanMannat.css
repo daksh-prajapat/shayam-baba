@@ -7,7 +7,7 @@
   border-bottom: var(--border-gold);
 }
 .nishan-hero h1 { font-family: var(--font-hindi); font-size: 2rem; color: var(--secondary); margin-bottom: 8px; }
-.nishan-hero p { font-family: var(--font-hindi); color: var(--text-muted); }
+.nishan-hero p { font-family: var(--font-hindi); color: rgba(255,255,255,0.85); }
 
 .nishan-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 50px; }
 .nishan-info-card, .mannat-info-card { padding: 30px; }

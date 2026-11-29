@@ -45,7 +45,7 @@
 
 .swamani-hero-sub {
   font-family: var(--font-hindi);
-  color: var(--text-secondary);
+  color: rgba(255,255,255,0.88);
   font-size: 1.05rem;
   margin-bottom: 20px;
 }

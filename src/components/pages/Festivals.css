@@ -7,7 +7,7 @@
   border-bottom: var(--border-gold);
 }
 .festivals-hero h1 { font-family: var(--font-hindi); font-size: 2rem; color: var(--secondary); margin-bottom: 8px; }
-.festivals-hero p { font-family: var(--font-hindi); color: var(--text-muted); }
+.festivals-hero p { font-family: var(--font-hindi); color: rgba(255,255,255,0.85); }
 
 .festivals-grid { display: flex; flex-direction: column; gap: 16px; max-width: 900px; margin: 0 auto; }
 

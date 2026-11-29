@@ -9,7 +9,7 @@
 .bh-hero-content { position: relative; z-index: 2; text-align: center; padding: 60px 20px; }
 .bh-hero-badge { display: inline-block; background: rgba(212,160,23,0.15); border: 1px solid rgba(212,160,23,0.4); color: var(--secondary); font-family: var(--font-hindi); font-size: 0.85rem; padding: 5px 18px; border-radius: 20px; margin-bottom: 14px; }
 .bh-hero h1 { font-family: var(--font-hindi); font-size: clamp(1.8rem,4vw,2.8rem); color: var(--secondary); margin-bottom: 10px; }
-.bh-hero-sub { font-family: var(--font-hindi); color: var(--text-secondary); font-size: 0.95rem; }
+.bh-hero-sub { font-family: var(--font-hindi); color: rgba(255,255,255,0.85); font-size: 0.95rem; }
 
 /* ── Container ── */
 .bh-container { padding: 40px 20px 80px; }

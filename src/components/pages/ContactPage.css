@@ -40,7 +40,7 @@
 
 .contact-hero p {
   font-family: var(--font-hindi);
-  color: var(--text-secondary);
+  color: rgba(255,255,255,0.88);
   font-size: 1rem;
 }
 

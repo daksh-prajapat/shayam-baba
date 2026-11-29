@@ -7,7 +7,7 @@
   border-bottom: var(--border-gold);
 }
 .bhajan-hero h1 { font-family: var(--font-hindi); font-size: 2rem; color: var(--secondary); margin-bottom: 8px; }
-.bhajan-hero p { font-family: var(--font-hindi); color: var(--text-muted); }
+.bhajan-hero p { font-family: var(--font-hindi); color: rgba(255,255,255,0.85); }
 
 .cat-filter { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 28px; }
 .cat-btn { padding: 8px 20px; border-radius: 20px; border: 1px solid rgba(212,160,23,0.3); background: transparent; color: var(--text-muted); cursor: pointer; font-family: var(--font-hindi); font-size: 0.88rem; transition: all 0.3s; }

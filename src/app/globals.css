@@ -108,6 +108,13 @@ body {
   padding-top: var(--header-h, 118px) !important;
 }
 
+/* ── Detail page topbars — margin-top to clear fixed header ── */
+.sd-topbar,
+.pd-topbar,
+.bdd-topbar {
+  margin-top: var(--header-h, 118px);
+}
+
 /* ── Container ── */
 .container {
   max-width: 1200px;

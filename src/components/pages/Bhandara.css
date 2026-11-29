@@ -28,7 +28,7 @@
   text-shadow: 0 2px 20px rgba(0,0,0,0.6);
 }
 .bhandara-hero-sub {
-  font-family: var(--font-hindi); color: var(--text-secondary);
+  font-family: var(--font-hindi); color: rgba(255,255,255,0.88);
   font-size: 1.05rem; margin-bottom: 28px;
 }
 .bhandara-hero-stats {
@@ -37,7 +37,7 @@
 }
 .bhandara-stat { display: flex; flex-direction: column; align-items: center; gap: 4px; }
 .bhandara-stat-num { font-size: 1.8rem; font-weight: 800; color: var(--secondary); }
-.bhandara-stat-label { font-family: var(--font-hindi); color: var(--text-muted); font-size: 0.78rem; }
+.bhandara-stat-label { font-family: var(--font-hindi); color: rgba(255,255,255,0.7); font-size: 0.78rem; }
 .bhandara-stat-divider { width: 1px; height: 40px; background: rgba(212,160,23,0.3); }
 .bhandara-hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 .bhandara-call-btn, .bhandara-wa-btn {

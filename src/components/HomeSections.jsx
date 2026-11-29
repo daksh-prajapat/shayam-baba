@@ -162,15 +162,15 @@ const swamaniItems = [
   { name: 'स्पेशल छप्पन भोग', price: 31000, icon: '👑', img: '/images/Chappan-Bhog.webp', tag: '⭐ सर्वश्रेष्ठ', special: true, slug: 'special-chhappan-bhog' },
 ]
 const prasadItems2 = [
-  { name: 'अर्जी + नारियल', price: 101, icon: '🥥', img: '/images/prasad1.jpg', tag: 'सबसे सरल', slug: 'arji-nariyal' },
-  { name: 'पंचमेवा, मोरछड़ी & इत्र', price: 501, icon: '🌸', img: '/images/marigold-offerings.jpg', tag: 'लोकप्रिय', slug: 'panchmewa-morchadi-itra' },
-  { name: 'पूर्ण प्रसाद थाली', price: 1100, icon: '🍯', img: '/images/prasad-hero.jpg', tag: '⭐ सर्वश्रेष्ठ', special: true, slug: 'poorn-prasad-thali' },
-  { name: 'विशेष पूर्ण थाली', price: 2100, icon: '👑', img: '/images/temple-hero2.jpg', tag: 'महा विशेष', special: true, slug: 'vishal-poorn-thali' },
+  { name: 'अर्जी + नारियल', price: 101, icon: '🥥', img: '/images/arji-nariyal.jfif', tag: 'सबसे सरल', slug: 'arji-nariyal' },
+  { name: 'पंचमेवा, मोरछड़ी & इत्र', price: 501, icon: '🌸', img: '/images/panchmewa.png', tag: 'लोकप्रिय', slug: 'panchmewa-morchadi-itra' },
+  { name: 'पूर्ण प्रसाद थाली', price: 1100, icon: '🍯', img: '/images/purn-parsad-thali.jpg', tag: '⭐ सर्वश्रेष्ठ', special: true, slug: 'poorn-prasad-thali' },
+  { name: 'विशेष पूर्ण थाली', price: 2100, icon: '👑', img: '/images/purn-special-thali.png', tag: 'महा विशेष', special: true, slug: 'vishal-poorn-thali' },
 ]
 const bhandaraItems = [
-  { name: '1000 व्यक्ति भंडारा', persons: 1000, icon: '🍽️', img: '/images/bhog.jpg', tag: 'छोटा भंडारा', color: '#e67e22', slug: 'chhota-bhandara-1000' },
-  { name: '5000 व्यक्ति भंडारा', persons: 5000, icon: '🏕️', img: '/images/festival.jpg', tag: 'मध्यम भंडारा', color: '#8e44ad', special: true, slug: 'madhyam-bhandara-5000' },
-  { name: '10000 व्यक्ति भंडारा', persons: 10000, icon: '👑', img: '/images/festival-lights.jpg', tag: 'महा भंडारा', color: '#D4A017', special: true, slug: 'maha-bhandara-10000' },
+  { name: '1000 व्यक्ति भंडारा', persons: 1000, icon: '🍽️', img: '/images/1000-vishal-bhandara.png', tag: 'छोटा भंडारा', color: '#e67e22', slug: 'chhota-bhandara-1000' },
+  { name: '5000 व्यक्ति भंडारा', persons: 5000, icon: '🏕️', img: '/images/5000-vishal-bhandara.png', tag: 'मध्यम भंडारा', color: '#8e44ad', special: true, slug: 'madhyam-bhandara-5000' },
+  { name: '10000 व्यक्ति भंडारा', persons: 10000, icon: '👑', img: '/images/10000-vishal-bhandara.png', tag: 'महा भंडारा', color: '#D4A017', special: true, slug: 'maha-bhandara-10000' },
 ]
 function SwamaniPrasadSection() {
   const [tab, setTab] = useState('swamani')

@@ -86,7 +86,9 @@ body {
   padding-top: var(--header-h, 118px);
 }
 
-/* ── All page-hero sections flush under fixed header ── */
+/* ── All page-hero sections flush under fixed header ──
+   All heroes need margin-top = header height so they START below the navbar,
+   not behind it. The padding-top inside handles internal spacing. ── */
 .swamani-hero,
 .bhandara-hero,
 .contact-hero,
@@ -105,7 +107,7 @@ body {
 .hotels-hero,
 .dharamshala-hero,
 .restaurants-hero {
-  padding-top: var(--header-h, 118px) !important;
+  margin-top: var(--header-h, 118px);
 }
 
 /* ── Detail page topbars — margin-top to clear fixed header ── */

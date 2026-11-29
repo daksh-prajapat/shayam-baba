@@ -1,7 +1,7 @@
 /* ── Admin Dashboard Styles ── */
 .admin-wrap {
   min-height: 100vh;
-  padding-top: var(--header-h, 118px);
+  margin-top: var(--header-h, 118px);
   background: #0d0514;
   color: #e0d0f0;
   font-family: 'Poppins', sans-serif;

@@ -12,7 +12,7 @@ export default function GoogleAdsTag() {
   return (
     <>
       <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ADS_ID}`}
+        src={`https://www.googletagmanager.com/gtag/js?id=${AW-18532838738}`}
         strategy="afterInteractive"
       />
       <Script id="google-ads-config" strategy="afterInteractive">

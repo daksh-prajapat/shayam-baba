@@ -1,3 +1,4 @@
+
 import './globals.css'
 import Script from 'next/script'
 import { Poppins, Tiro_Devanagari_Hindi } from 'next/font/google'
@@ -28,6 +29,11 @@ const description = 'Khatu Shyam Ji darshan timing, swamani bhog booking and pra
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
+
+  verification: {
+    google: 'ISoAUyE_arMSGb8s5nm36deOtQH3DKZBzTUGF_8tc40',
+  },
+
   title: {
     default: title,
     template: '%s',

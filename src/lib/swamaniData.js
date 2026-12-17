@@ -6,7 +6,7 @@ export const swamaniList = [
     nameEn: 'Laddu Puri Sabji',
     price: 11000,
     icon: '🍛',
-    img: 'https://instasize.com/api/image/4f044b775c214a027869b6424dd527a2eceaa15491e7e6df50ea5e5d30f39519.jpeg',
+    img: '"F:\images\laddu-puri.jfif"',
     tag: 'सबसे लोकप्रिय',
     desc: 'ताजे लड्डू, पूरी और सब्जी का पवित्र भोग',
     fullDesc: 'लड्डू पूरी सब्जी स्वामणी बाबा श्याम जी को अत्यंत प्रिय भोग है। इसमें ताजे बेसन के लड्डू, घी में तली पूरी और मौसमी सब्जी शामिल होती है। यह भोग विशेष रूप से बाबा के प्रातःकाल के दर्शन के समय चढ़ाया जाता है।',

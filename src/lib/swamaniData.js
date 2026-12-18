@@ -23,7 +23,7 @@ export const swamaniList = [
     nameEn: 'Kheer Puri Sabji',
     price: 8100,
     icon: '🥛',
-    img: '/images/prasad1.jpg',
+    img: 'https://instasize.com/api/image/fe464b1ed557c7f863ef85d6be897eca81a895773d5490b4c7db92afbbb1f72b.jpeg',
     tag: 'विशेष भोग',
     desc: 'मीठी खीर, घी की पूरी और सब्जी',
     fullDesc: 'खीर पूरी सब्जी स्वामणी में शुद्ध दूध से बनी मीठी खीर, देशी घी में तली पूरी और ताजी सब्जी शामिल है। यह भोग बाबा को मिठास और श्रद्धा से चढ़ाया जाता है।',

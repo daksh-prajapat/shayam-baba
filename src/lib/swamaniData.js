@@ -40,7 +40,7 @@ export const swamaniList = [
     nameEn: 'Churma Puri Sabji',
     price: 11000,
     icon: '🍯',
-    img: '/images/marigold-offerings.jpg',
+    img: '/images/churma-puri-sabji.jpg',
     tag: 'बाबा का प्रिय',
     desc: 'गेहूं का मीठा चूरमा, पूरी और सब्जी',
     fullDesc: 'चूरमा पूरी सब्जी बाबा श्याम का सबसे प्रिय भोग माना जाता है। गेहूं के आटे में देशी घी और गुड़ मिलाकर बनाया मीठा चूरमा, घी की पूरी और ताजी सब्जी — यह त्रिवेणी भोग बाबा को अत्यंत प्रिय है।',

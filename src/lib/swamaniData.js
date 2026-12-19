@@ -74,7 +74,7 @@ export const swamaniList = [
     nameEn: 'Churma Laddu',
     price: 15100,
     icon: '🟡',
-    img: '/images/laddu.jpg',
+    img: '/images/churma-laddu.jpg',
     tag: 'विशेष मिठाई',
     desc: 'चूरमे के स्वादिष्ट घी के लड्डू',
     fullDesc: 'चूरमा लड्डू देशी घी, गेहूं के आटे और गुड़ से बने विशेष लड्डू हैं। ये लड्डू बाबा को अत्यंत प्रिय हैं। इनका स्वाद अनूठा होता है — मिठास, घी की खुशबू और मेवों का सम्मिश्रण।',

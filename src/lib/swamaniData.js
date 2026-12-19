@@ -125,7 +125,7 @@ export const swamaniList = [
     nameEn: 'Gond Dry Fruit Laddu',
     price: 20000,
     icon: '🫙',
-    img: 'public/images/gond-dry-fruit-laddu.jpg',
+    img: '/images/gond-dry-fruit-laddu.jpg',
     tag: 'विशेष स्वामणी',
     desc: 'गोंद और मेवे के विशेष औषधीय लड्डू',
     fullDesc: 'गोंद ड्राय फ्रूट लड्डू एक विशेष और पोषक भोग है। इसमें खाद्य गोंद (edible gum) को घी में भूनकर बादाम, काजू, पिस्ता, अखरोट और किशमिश के साथ मिलाकर लड्डू बनाए जाते हैं।',

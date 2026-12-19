@@ -193,7 +193,7 @@ export const swamaniList = [
     nameEn: 'Kesar Pista Peda',
     price: 25000,
     icon: '🟨',
-    img: '/images/marigold-offerings.jpg',
+    img: 'public/images/kesar-pista-peda.jpg',
     tag: 'केसर विशेष',
     desc: 'केसर और पिस्ते का शाही पेड़ा',
     fullDesc: 'केसर पिस्ता पेड़ा एक शाही और विशेष भोग है। शुद्ध मावे में असली केसर का रंग और सुगंध और ताजे पिस्ते मिलाकर बनाया गया यह पेड़ा बाबा को अत्यंत प्रिय है।',

@@ -162,8 +162,8 @@ const swamaniItems = [
   { name: 'स्पेशल छप्पन भोग', price: 31000, icon: '👑', img: '/images/special-chhappan-bhog.jpeg', tag: '⭐ सर्वश्रेष्ठ', special: true, slug: 'special-chhappan-bhog' },
 ]
 const prasadItems2 = [
-  { name: 'अर्जी + नारियल', price: 251, icon: '🥥', img: '/images/arji-nariyal.jfif', tag: 'सबसे सरल', slug: 'arji-nariyal' },
-  { name: 'पंचमेवा, मोरछड़ी & इत्र', price: 501, icon: '🌸', img: '/images/panchmewa.png', tag: 'लोकप्रिय', slug: 'panchmewa-morchadi-itra' },
+  { name: 'अर्जी + नारियल', price: 251, icon: '🥥', img: '/images/prasad1.jpg', tag: 'सबसे सरल', slug: 'arji-nariyal' },
+  { name: 'पंचमेवा, मोरछड़ी & इत्र', price: 501, icon: '🌸', img: '/images/marigold-offerings.jpg', tag: 'लोकप्रिय', slug: 'panchmewa-morchadi-itra' },
   { name: 'पूर्ण प्रसाद थाली', price: 1100, icon: '🍯', img: '/images/purn-parsad-thali.jpg', tag: '⭐ सर्वश्रेष्ठ', special: true, slug: 'poorn-prasad-thali' },
   { name: 'विशेष पूर्ण थाली', price: 2100, icon: '👑', img: '/images/purn-special-thali.jpg', tag: 'महा विशेष', special: true, slug: 'vishal-poorn-thali' },
 ]

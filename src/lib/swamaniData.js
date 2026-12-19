@@ -158,7 +158,7 @@ export const swamaniList = [
     name: 'दिलखुशार स्वामणी',
     nameEn: 'Dilkhushar Swamani',
     price: 23000,
-    icon: '💛',
+    icon: 'public/images/dilkhushar-swamani.jpg',
     img: 'public/images/dilkhushar-swamani.jpg',
     tag: 'मन प्रसन्न',
     desc: 'मिश्रित मिठाइयों का भव्य भोग',

@@ -159,7 +159,7 @@ export const swamaniList = [
     nameEn: 'Dilkhushar Swamani',
     price: 23000,
     icon: '💛',
-    img: '/images/temple-hero2.jpg',
+    img: 'public/images/dilkhushar-swamani.jpg',
     tag: 'मन प्रसन्न',
     desc: 'मिश्रित मिठाइयों का भव्य भोग',
     fullDesc: 'दिलखुशार स्वामणी अपने नाम के अनुसार "दिल को खुश करने वाली" स्वामणी है। इसमें विभिन्न प्रकार की मिठाइयां — पेड़ा, बर्फी, लड्डू, हलवा और मेवे — एक साथ भोग में शामिल होते हैं।',

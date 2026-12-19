@@ -108,7 +108,7 @@ export const swamaniList = [
     nameEn: 'Bundi',
     price: 17000,
     icon: '🟤',
-    img: '/images/prasad1.jpg',
+    img: 'public/images/bundi.jpg',
     tag: 'देशी घी',
     desc: 'देशी घी की शुद्ध मीठी बूंदी',
     fullDesc: 'शुद्ध देशी घी में बनी मीठी बूंदी बाबा श्याम का प्रिय प्रसाद है। बेसन की ताजी बूंदी को घी में तलकर और चीनी की चाशनी में डुबोकर तैयार किया जाता है।',

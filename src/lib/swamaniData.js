@@ -210,7 +210,7 @@ export const swamaniList = [
     nameEn: 'Special Chhappan Bhog',
     price: 31000,
     icon: '👑',
-    img: '/images/Chappan-Bhog.webp',
+    img: '/images/Chappan-Bhog.jpg',
     tag: '⭐ सर्वश्रेष्ठ',
     special: true,
     desc: '56 प्रकार के पकवानों का महाभोग',

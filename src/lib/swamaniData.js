@@ -142,7 +142,7 @@ export const swamaniList = [
     nameEn: 'Gond Pak Swamani',
     price: 23000,
     icon: '✨',
-    img: '/images/gond-pak-swamani.jpg',
+    img: 'public/images/gond-pak-swamani.jpg',
     tag: 'उच्च श्रेणी',
     desc: 'गोंद पाक का विशेष पौष्टिक भोग',
     fullDesc: 'गोंद पाक एक अत्यंत पौष्टिक और स्वादिष्ट मिठाई है। इसमें गोंद को देशी घी में भूनकर चीनी की चाशनी में पकाया जाता है और विभिन्न मेवे मिलाए जाते हैं। यह भोग विशेष अवसरों पर बाबा को अर्पित किया जाता है।',

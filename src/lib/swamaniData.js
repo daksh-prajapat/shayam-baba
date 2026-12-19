@@ -91,7 +91,7 @@ export const swamaniList = [
     nameEn: 'Bundi Dry Fruits',
     price: 17000,
     icon: '🌰',
-    img: '/images/temple2.jpg',
+    img: 'public/images/bundi-dry-fruits.jpg',
     tag: 'प्रीमियम भोग',
     desc: 'बूंदी के साथ काजू, बादाम, किशमिश',
     fullDesc: 'बूंदी ड्राय फ्रूट्स एक विशेष प्रीमियम भोग है जिसमें देशी घी की बूंदी के साथ उत्तम गुणवत्ता के ड्राय फ्रूट्स — काजू, बादाम, पिस्ता, किशमिश शामिल हैं।',

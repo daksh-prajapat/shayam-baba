@@ -165,7 +165,7 @@ const prasadItems2 = [
   { name: 'अर्जी + नारियल', price: 251, icon: '🥥', img: '/images/arji-nariyal.jfif', tag: 'सबसे सरल', slug: 'arji-nariyal' },
   { name: 'पंचमेवा, मोरछड़ी & इत्र', price: 501, icon: '🌸', img: '/images/panchmewa.png', tag: 'लोकप्रिय', slug: 'panchmewa-morchadi-itra' },
   { name: 'पूर्ण प्रसाद थाली', price: 1100, icon: '🍯', img: '/images/purn-parsad-thali.jpg', tag: '⭐ सर्वश्रेष्ठ', special: true, slug: 'poorn-prasad-thali' },
-  { name: 'विशेष पूर्ण थाली', price: 2100, icon: '👑', img: '/images/purn-special-thali.png', tag: 'महा विशेष', special: true, slug: 'vishal-poorn-thali' },
+  { name: 'विशेष पूर्ण थाली', price: 2100, icon: '👑', img: '/images/purn-special-thali.jpg', tag: 'महा विशेष', special: true, slug: 'vishal-poorn-thali' },
 ]
 const bhandaraItems = [
   { name: '1000 व्यक्ति भंडारा', persons: 1000, icon: '🍽️', img: '/images/1000-vishal-bhandara.png', tag: 'छोटा भंडारा', color: '#e67e22', slug: 'chhota-bhandara-1000' },

@@ -4,7 +4,7 @@ export const prasadList = [
     slug: 'arji-nariyal',
     name: 'अर्जी + नारियल',
     nameEn: 'Arji + Nariyal',
-    price: 101,
+    price: 251,
     icon: '🥥',
     img: '/images/prasad1.jpg',
     tag: 'सबसे सरल',

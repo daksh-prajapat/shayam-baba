@@ -158,8 +158,8 @@ function TempleStatusSection() {
 const swamaniItems = [
   { name: 'लड्डू पूरी सब्जी', price: 11000, icon: '🍛', img: '/images/laddu-puri.jpg', tag: 'सबसे लोकप्रिय', slug: 'laddu-puri-sabji' },
   { name: 'चूरमा', price: 9500, icon: '🍯', img: '/images/churma-main.jfif', tag: 'बाबा का प्रिय', slug: 'churma' },
-  { name: 'गोंद ड्राय फ्रूट लड्डू', price: 20000, icon: '🫙', img: '/images/dry-fruits-gond.png', tag: 'विशेष भोग', slug: 'gond-dry-fruit-laddu' },
-  { name: 'स्पेशल छप्पन भोग', price: 31000, icon: '👑', img: '/images/Chappan-Bhog.webp', tag: '⭐ सर्वश्रेष्ठ', special: true, slug: 'special-chhappan-bhog' },
+  { name: 'गोंद ड्राय फ्रूट लड्डू', price: 20000, icon: '🫙', img: '/images/gond-dry-fruit-laddu.jpg', tag: 'विशेष भोग', slug: 'gond-dry-fruit-laddu' },
+  { name: 'स्पेशल छप्पन भोग', price: 31000, icon: '👑', img: 'images/special-chhappan-bhog.jpeg', tag: '⭐ सर्वश्रेष्ठ', special: true, slug: 'special-chhappan-bhog' },
 ]
 const prasadItems2 = [
   { name: 'अर्जी + नारियल', price: 251, icon: '🥥', img: '/images/arji-nariyal.jfif', tag: 'सबसे सरल', slug: 'arji-nariyal' },

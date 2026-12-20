@@ -433,7 +433,7 @@ export default function PrasadClient() {
                   <label className="hindi-text">सेवा का प्रकार *</label>
                   <select value={form.service} onChange={e => setForm({ ...form, service: e.target.value })} required>
                     <option value="">सेवा चुनें</option>
-                    <option>🥥 अर्जी + नारियल ₹101</option>
+                    <option>🥥 अर्जी + नारियल ₹251</option>
                     <option>🌸 पंचमेवा, मोरछड़ी & इत्र ₹501</option>
                     <option>🍯 चूरमा प्रसाद ₹501</option>
                     <option>🍮 पेड़ा प्रसाद ₹501</option>

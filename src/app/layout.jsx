@@ -25,7 +25,7 @@ const tiro = Tiro_Devanagari_Hindi({
 })
 
 const title = 'खाटू श्याम जी | Khatu Shyam Ji — Prasad, Swamani, Darshan'
-const description = 'Explore Khatu Shyam Ji Prasad, Swamani booking online and Darshan details. Get complete information about Baba Shyam's offerings, seva and devotional services.'
+const description = "Explore Khatu Shyam Ji Prasad, Swamani booking online and Darshan details. Get complete information about Baba Shyam's offerings, seva and devotional services."
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),

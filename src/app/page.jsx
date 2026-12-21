@@ -4,7 +4,7 @@ import { pageMeta, faqJsonLd, homeFaqs } from '@/lib/seo'
 
 export const metadata = pageMeta({
   title: 'खाटू श्याम जी | Khatu Shyam Ji — Prasad, Swamani, Darshan',
-  description: 'Explore Khatu Shyam Ji Prasad, Swamani booking online and Darshan details. Get complete information about Baba Shyam's offerings, seva and devotional services.',
+  description: "Explore Khatu Shyam Ji Prasad, Swamani booking online and Darshan details. Get complete information about Baba Shyam's offerings, seva and devotional services.",
   path: '/',
   keywords: [
     'खाटू श्याम जी',

@@ -4,7 +4,7 @@ import { pageMeta, faqJsonLd, homeFaqs } from '@/lib/seo'
 
 export const metadata = pageMeta({
   title: 'खाटू श्याम जी | Khatu Shyam Ji — Prasad, Swamani, Darshan',
-  description: 'Khatu Shyam Ji darshan timing, swamani bhog booking and prasad. खाटू धाम, सीकर। Falgun Mela 2027. Call 9051858687.',
+  description: 'Explore Khatu Shyam Ji Prasad, Swamani booking online and Darshan details. Get complete information about Baba Shyam's offerings, seva and devotional services.',
   path: '/',
   keywords: [
     'खाटू श्याम जी',
